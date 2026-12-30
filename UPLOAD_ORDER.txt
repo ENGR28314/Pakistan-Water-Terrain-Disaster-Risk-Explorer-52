@@ -1,0 +1,15 @@
+SIMPLE UPLOAD - no folders to create. On GitHub: Add file -> Upload files -> drag the files, then Commit.
+Unzip parts 1-3 first and upload the .py / .txt files inside them to the repository root (same level as app.py).
+
+REQUIRED (in this order, one commit each):
+1. part1_main_code_upload_first.zip   -> unzip, upload all 58 files in it (includes requirements.txt with crewai and litellm)
+2. part2_security_data1_and_data2.zip -> unzip, upload the 2 .py files
+3. part3_security_data3.zip           -> unzip, upload the 1 .py file
+4. terrain_ext.zip                    -> upload this ONE FILE as it is (do NOT unzip it). The app unpacks it at start-up.
+
+DO NOT UPLOAD: part5_folders_assets_logos_docs_tests_streamlit.zip (optional docs/tests/website), __pycache__, .pytest_cache.
+
+IMPORTANT - delete these old files from the repository if they exist: crew_agents.py (duplicate agents page removed). The Glaciers tab is in glaciers.py + glaciers_data.py and the COP section is cop.py, the CPEC Secretariat section is cpec_secretariat.py, the new Army-section tab is army_water_sifc.py (all inside part 1).
+
+Then in Streamlit Cloud: main file = app.py, then Reboot app (it reinstalls packages, a few minutes).
+Groq/OpenAI/Anthropic/Gemini keys: Streamlit Settings -> Secrets (GROQ_API_KEY = "...") - never commit keys.
